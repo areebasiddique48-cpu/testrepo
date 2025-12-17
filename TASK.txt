@@ -1,0 +1,30 @@
+CLOUDTRAIL, IAM, S3 and VPC TASK*
+
+*TASK 1*
+1. Create a group ( yourname_prac)
+2. Create a user ( yourname_prac)
+3. Add yournuser to your group
+4. Attach cloud trail full access to that group.
+5. Create a custom policy that this user can do every thing in cloud trail but unable to delete it.
+6. Login from your user create a trail download logs to you local systems from s3.
+7. Try to delete your trail with your user it will show error on deletion.
+
+*TASK 2*
+Create a user with (yourname_test)
+Create a custom policy that user cant create group in IAM.
+Create another policy that user cant delete user in IAM.
+Attach IAM full access to your new user
+Apply these custom policy to second User you created
+Login from that user create a group in IAM it will show you error.
+After this try to delete your user 1 which you created earlier it will show error.
+
+TASK 3*
+Create a bucket with (yourname-test)
+Upload objects in this bucket then make a custom policy for your task2 user that he/she can upload and delete objects  in your bucket but cannot delete your bucket.
+
+Task 4*
+Create a custom VPC with CIDR  10.0.0.0/16 with 4 subnets 2 public and 2 private along with proper route table and attach internet gateway on public subnets.
+
+NOTE: 
+1-All resources must be in N.virginia. 
+2-Take a snapshot when you done and share it into your class group then delete your all resources.
